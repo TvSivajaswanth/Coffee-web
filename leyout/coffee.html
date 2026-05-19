@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee </title>
+    <style>
+        * {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #411717;
+            box-sizing: border-box;
+        }
+
+
+        header {
+            background-color: #472222;
+            padding: 12px 50px;
+            display: flex;
+            align-content: center;
+            justify-content: space-between;
+        }
+
+        header .logo {
+            display: flex;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        nav ul {
+            display: flex;
+            margin: 20px;
+            list-style: none;
+            padding: 0;
+        }
+
+        header nav ul li {
+            margin: 0 14px;
+            color: rgb(171, 58, 33);
+            font-weight: bold;
+            padding: 5px;
+            border-radius: 13px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+        }
+
+        .hero {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 50px;
+            background-color: #411717;
+            color: white;
+        }
+
+        .hero-text {
+            max-width: 50%
+        }
+
+        .hero-text h3 {
+            color: orange;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text h1 {
+            font-size: 22px;
+            margin: 10px 0;
+        }
+
+        .hero-text p {
+            color: #ddd;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .buttons button {
+            padding: 12px 25px;
+            border-radius: 20px;
+            margin-right: 12px;
+            border: none;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .buttons .order {
+            background: orange;
+            color: black;
+        }
+
+        .buttons .order:hover {
+            background: #e69500;
+        }
+
+        .buttons .contact {
+            background: transparent;
+            border: 2px solid white;
+            color: white;
+        }
+
+        .buttons .contact:hover {
+            background: white;
+            color: #3b1d1d;
+        }
+
+        .hero-image {
+            margin-left: 40%;
+            border-radius: 10px;
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        header nav ul li:hover {
+            text-shadow: 0 10px 20px gold;
+            background: #ddd;
+            color: rgb(176, 146, 38);
+        }
+
+        .hero-image img:hover {
+            transform: scale(1.1);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.8);
+        }
+
+        .coffees {
+            margin: 50px 50px;
+            width: 300px;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            font-weight: bold;
+            border: 3px solid white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .coffees:hover {
+            transform: translateY(-6px);
+            /* lift effect on hover */
+        }
+
+        div button {
+            background: #e69500;
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+
+        div button:hover {
+            background: #cf911d;
+            transform: scale(1.1);
+
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            color: #ddd;
+        }
+
+        .menu-items {
+            display: flex;
+            flex-wrap: wrap;
+            /* wrap items to next row if screen is small */
+            justify-content: center;
+            gap: 20px;
+            /* spacing between cards */
+            margin: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">☕ Coffee</div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Menu</li>
+                <li>Gallary</li>
+                <li>Contect</li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+        <div class="hero-text">
+            <h3>Best Coffee</h3>
+            <h1>Make Your Day Great With Our Special Coffee!</h1>
+            <p>Welcome to our coffee paradise where every bean tells a story and every cup sparks joy.</p>
+            <div class="buttons">
+                <button class="order">Order Now</button>
+                <button class="contact">Contact Us</button>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="image.png" alt="Coffee Cup">
+        </div>
+    </section>
+    <header class="menu">
+        <h2>Coffee MENU ☕</h2>
+        <h3>Coffee & Conversations</h3>
+    </header>
+    <div class="menu-items">
+        <div class="coffees">
+            <img src="Espresso1.png" width="300px" alt="Coffee Cup">
+            <h3>Espresso</h3>
+            <p>$20 💸</p>
+            <button>Buy</button>
+        </div>
+
+        <div class="coffees">
+            <img src="Doppio3.png" width="300px" height="200px" alt="Latte">
+            <h3>Latte</h3>
+            <p>$25 💸</p>
+            <button>Buy</button>
+        </div>
+
+        <div class="coffees">
+            <img src="Ristretto2.png" width="300px" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>$22 💸</p>
+            <button>Buy</button>
+        </div>
+        </div>
+        <footer>
+            <!-- Simple Footer -->
+            <footer>
+                <p style="text-align:center; padding:20px ; background:#2a0d0d; color:#ddd;">
+                    © 2025 Coffee Shop | Contact: hello@coffee.com
+                </p>
+            </footer>
+
+        </footer>
+</body>
+
+</html>
